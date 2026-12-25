@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Remote
+GenericName=Infrared Remote Control
+Comment=Control TVs, soundbars, fans and lights by infrared
+Exec=omaremote
+Icon=io.github.imdabossou.Omaremote
+Terminal=false
+Categories=GTK;Utility;
+Keywords=infrared;ir;tv;blaster;soundbar;fan;lights;
+StartupNotify=true
+StartupWMClass=io.github.imdabossou.Omaremote
+X-Purism-FormFactor=Workstation;Mobile;
